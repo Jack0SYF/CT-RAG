@@ -1,0 +1,4 @@
+numpy
+pyyaml
+sentence-transformers
+tiktoken

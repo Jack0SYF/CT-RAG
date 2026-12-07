@@ -1,0 +1,37 @@
+paths:
+  units: data/knowledge_base/units.jsonl
+  cross_references: data/knowledge_base/cross_references.jsonl
+  questions: data/questions/questions.jsonl
+  answer_prompt: prompts/answer_generation.txt
+  judge_prompt: prompts/judge.txt
+  output_dir: outputs
+
+models:
+  embedding: BAAI/bge-m3
+  reranker: BAAI/bge-reranker-v2-m3
+  tokenizer: o200k_base
+  generator: ""
+  judge: ""
+
+retrieval:
+  bm25_k1: 1.2
+  bm25_b: 0.75
+  rrf_constant: 60
+  rerank_top_n: 72
+  num_seeds: 10
+  num_nested_items: 6
+  expansion_depth: 2
+  cross_reference_discount: 0.95
+  structural_discount: 0.90
+  max_expanded_units: 48
+  max_candidates: 60
+  cross_reference_expansion: true
+  structural_expansion: true
+  path_aware_ranking: true
+
+assembly:
+  evidence_budget: 4000
+  context_completion: true
+
+generation:
+  runs: 3

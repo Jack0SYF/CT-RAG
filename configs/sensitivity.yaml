@@ -1,0 +1,7 @@
+base: configs/default.yaml
+
+grid:
+  retrieval.num_seeds: [5, 10, 20, 40]
+  retrieval.num_nested_items: [2, 4, 6, 8, 12, null]
+  retrieval.expansion_depth: [1, 2, 3]
+  assembly.evidence_budget: [2000, 4000, 8000, 16000]

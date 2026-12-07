@@ -1,0 +1,16 @@
+base: configs/default.yaml
+
+variants:
+  full: {}
+  without_cross_reference_expansion:
+    retrieval:
+      cross_reference_expansion: false
+  without_structural_expansion:
+    retrieval:
+      structural_expansion: false
+  without_path_aware_ranking:
+    retrieval:
+      path_aware_ranking: false
+  without_context_completion:
+    assembly:
+      context_completion: false
